@@ -3,7 +3,7 @@
 class Rql < Formula
   desc "Structural code index that gives coding agents extra senses"
   homepage "https://repoql.com"
-  version "1.7.25"
+  version "1.7.26"
 
   livecheck do
     # FormulaAudit/LivecheckUrlSymbol misfires here: it treats the first `url`
@@ -17,23 +17,23 @@ class Rql < Formula
 
   on_macos do
     on_arm do
-      url "https://downloads.repoql.ai/1.7.25/osx-arm64/rql-1.7.25-osx-arm64.tar.gz"
-      sha256 "f5c01f06b213724188169c700dd55d3731405d28b5aceeb0e42782b4613223ad"
+      url "https://downloads.repoql.ai/1.7.26/osx-arm64/rql-1.7.26-osx-arm64.tar.gz"
+      sha256 "570ce121b46b0919e7f5b747e08b307c3b3be2a3d86d0c3895e2555ec6abf336"
     end
     on_intel do
-      url "https://downloads.repoql.ai/1.7.25/osx-x64/rql-1.7.25-osx-x64.tar.gz"
-      sha256 "7d5cd064dcde645319eb8748f8bcdf8787b6b4e7d8b6100d2901917feea750e1"
+      url "https://downloads.repoql.ai/1.7.26/osx-x64/rql-1.7.26-osx-x64.tar.gz"
+      sha256 "fc5b68b2237869438c6e2b8b8e7fc5c497d82e08377a2b038bf61552a4eb22d5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://downloads.repoql.ai/1.7.25/linux-arm64/rql-1.7.25-linux-arm64.tar.gz"
-      sha256 "c3d636a1c3baa7965f3a6c3fbc9e6a096d9c9f3678c2720b018d4583b9ad33dd"
+      url "https://downloads.repoql.ai/1.7.26/linux-arm64/rql-1.7.26-linux-arm64.tar.gz"
+      sha256 "cd166817cc792d31ec80587db19c49b90a47a13536826c96fcdc5a9eb357fdc4"
     end
     on_intel do
-      url "https://downloads.repoql.ai/1.7.25/linux-x64/rql-1.7.25-linux-x64.tar.gz"
-      sha256 "81ca18e28ec649b642174880045bdbd3634c0ed68e452ec700b028a05e3e1804"
+      url "https://downloads.repoql.ai/1.7.26/linux-x64/rql-1.7.26-linux-x64.tar.gz"
+      sha256 "ad5cb997f16817f8714c35d1409e3a31099f26ebfdc08bc7cf72f184956582dc"
     end
   end
 
